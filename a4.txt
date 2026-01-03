@@ -1,1 +1,2 @@
 jhbvuhvyhik
+git reset --hard HEAD~1
