@@ -1,3 +1,7 @@
 hfuuhyvafihbvglyuvGIUfgUL>
 modified by master file5(a5.txt)
+<<<<<<< HEAD
 git reset --hard HEAD~1
+=======
+feature-2
+>>>>>>> feature-2
