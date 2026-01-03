@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 efuuhuhufhu
 git reset --hard HEAD~1
+=======
+efuuhuhufhu 
+jehguhouwehijweg(feature-1)
+>>>>>>> feature-1
