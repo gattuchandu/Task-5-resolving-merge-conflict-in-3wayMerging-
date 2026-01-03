@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 efuuhuhufhu 
 jehguhouwehijweg(feature-1)
+=======
+efuuhuhufhu
+feature-2
+>>>>>>> feature-2
